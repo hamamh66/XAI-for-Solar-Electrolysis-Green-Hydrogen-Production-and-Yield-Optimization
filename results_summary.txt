@@ -1,0 +1,27 @@
+Results Summary (Hydrogen Yield Prediction)
+
+Dataset:
+- Source: NASA POWER API (daily point data)
+- Location: (24.7136, 46.6753)
+- Period: 2022-01-01 to 2024-12-31
+- Train/Test split: chronological 80/20
+- Output folder: /content/drive/MyDrive/GreenHydrogen_SolarElectrolysis_XAI/outputs_20260204_050232
+
+Model performance on test set (Random Forest):
+- R2 = 0.9997
+- MAE = 0.001692 kg/day
+- RMSE = 0.002325 kg/day
+
+Saved artifacts:
+- nasa_power_daily.csv
+- engineered_dataset.csv
+- metrics.csv
+- metrics_table.tex
+- predictions_test.csv
+- fig_actual_vs_pred_scatter.png
+- fig_residual_distribution.png
+- fig_timeseries_test.png
+- fig_shap_summary.png
+- fig_shap_dependence_irradiance.png
+- lime_explanation_sample.txt
+- dice_counterfactuals.csv OR dice_counterfactuals_note.txt

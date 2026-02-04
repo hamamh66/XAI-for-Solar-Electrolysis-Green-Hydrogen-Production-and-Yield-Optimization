@@ -1,0 +1,11 @@
+LIME explanation for date: 2024-05-26
+Predicted H2 (kg/day): 0.725492
+
+pv_kwh_day > 56.69: +0.115318
+ALLSKY_SFC_SW_DWN > 7.09: +0.103910
+146.50 < dayofyear <= 256.00: -0.002368
+14.74 < RH2M <= 25.26: +0.002254
+elec_eff <= 0.64: -0.001787
+T2M > 33.45: -0.001323
+WS2M > 3.40: -0.000884
+3.00 < month <= 5.00: +0.000684
